@@ -1,0 +1,41 @@
+.button {
+	height: 42px;
+	width: 198px;
+	--border-radius: 5px;
+	font-family: "PT Sans", sans-serif;
+	font-weight: 700;
+	font-size: 16px;
+	margin: 0;
+	letter-spacing: normal;
+	text-transform: none;
+	--background: transparent;
+}
+
+.button_yellow_background {
+	--background: var(--yellow);
+	--color: var(--violet)
+}
+
+.button_blue_background {
+	--background: var(--blue);
+}
+
+.button_green_background {
+	--background: var(--green);
+}
+
+.button_white_background {
+	--background: var(--white);
+}
+
+.button_violet_color{
+	--border-color: var(--violet);
+	--border-style: solid;
+	--color: var(--violet);
+}
+
+.button_blur_color{
+	--border-color: var(--blue);
+	--border-style: solid;
+	--color: var(--blue);
+}

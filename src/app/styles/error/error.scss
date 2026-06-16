@@ -1,0 +1,22 @@
+.error_message {
+	color: var(--red);
+	font-size: 12px;
+}
+
+ion-item.item.invalid {
+	--border-radius: 5px;
+	--border-color: var(--red);
+	--border-width: 2px;
+	--border-style: solid;
+}
+/*****************/
+ion-item.item.invalid .label {
+	color: var(--red);
+}
+
+/****************/
+.error_wrapper {
+	position: absolute;
+	top: 47px;
+	left: 0px;
+}

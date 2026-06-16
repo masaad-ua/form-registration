@@ -1,0 +1,35 @@
+@font-face {
+  font-family: 'PT Sans';
+  src: url("./ptsans/PTSansRegular.woff2") format("woff2"),
+  url("./ptsans/PTSansRegular.woff") format("woff"),
+  url("./ptsans/PTSansRegular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'PT Sans';
+  src: url("./ptsans/PTSansBold.woff2") format("woff2"),
+  url("./ptsans/PTSansBold.woff") format("woff"),
+  url("./ptsans/PTSansBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+	font-family: 'Prompt';
+	src: url("./prompt/Prompt-Bold.woff2") format("woff2"),
+	url("./prompt/Prompt-Bold.woff") format("woff"),
+	url("./prompt/Prompt-Bold.ttf") format("truetype");
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Prompt';
+	src: url("./prompt/Prompt-Bold.woff2") format("woff2"),
+	url("./prompt/Prompt-Bold.woff") format("woff"),
+	url("./prompt/Prompt-Bold.ttf") format("truetype");
+	font-weight: 700;
+	font-style: normal;
+}

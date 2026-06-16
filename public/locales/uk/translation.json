@@ -1,0 +1,63 @@
+{
+	"AUTH_PAGE": {
+		"PASSWORD": "Пароль",
+		"PASSWORD_PLACEHOLDER": "********",
+		"ENTER": "Увійти",
+		"REGISTRATION": "Реєстрація",
+		"HAVE_ACCOUNT": "",
+		"EMAIL": "Пошта",
+		"EMAIL_PLACEHOLDER": "example@email.com",
+		"REGISTER": "Зареєструватись",
+		"WELCOME_PAGE": {
+			"ABOUT_APP": "Про додаток",
+			"UPDATE_APP":"Oновити додаток"
+		},
+		"SIGN_IN": {
+			"ENTRY": "Вхід",
+			"REMEMBER_ME": "Запам'ятати мене",
+			"HAVE_NOT_ACCOUNT": "Немає акаунту ?"
+		},
+		"SIGNUP_STEP1": {
+			"STEP1": "Крок 1",
+			"STEP2": "Крок 2",
+			"NAME": "Ім'я",
+			"NAME_PLACEHOLDER": "Введіть своє ім’я",
+			"LASTNAME": "Прізвище",
+			"LASTNAME_PLACEHOLDER": "Введіть своє прізвище",
+			"PASSWORD": "Пароль",
+			"REPEAT_PASSWORD": "Повторіть пароль",
+			"HAVE_ACCOUNT": "Є акаунт ?"
+		},
+		"SIGNUP_STEP2": {
+			"DOWNLOAD_PHOTO": "Завантажити фото",
+			"ABOUT_MYSELF": "Про себе",
+			"SEVERAL_WORDS_ABOUT_MYSELF": "Напишіть декілька слів про себе",
+			"CHOOSE_ROLE": "Оберіть режим профілю",
+			"ADDRESS": "Адреса",
+			"PHONE": "Номер телефону",
+			"PHONE_PLACEHOLDER": "+38 093 000 00 00",
+			"STREET": "Вулиця",
+			"STREET_PLACEHOLDER": "Вулиця, будинок/корпус",
+			"APARTMENT": "Квартира",
+			"APARTMENT_PLACEHOLDER": "Введіть номер квартири",
+			"REGION": "Регіон",
+			"REGION_PLACEHOLDER": "Оберіть свій регіон",
+			"CITY": "Місто",
+			"CITY_PLACEHOLDER": "Оберіть своє місто",
+			"POST_CODE": "Поштовий індекс",
+			"POST_CODE_PLACEHOLDER": "00000"
+		}
+	},
+	"ERROR": {
+		"REQUIRED_EMAIL": "Це поле є обов’язковим.",
+		"INVALID_EMAIL": "Не вірний формат пошти.",
+		"REQUIRED_PASSWORD": "Це поле є обов’язковим.",
+		"MINLENGTH_PASSWORD": "Занадто короткий пароль (мінімум 6 символів).",
+		"MAXLENGTH_PASSWORD": "Пароль не може перевищувати 32 символи.",
+		"WEAK_PASSWORD": "Пароль повинен містити літери та цифри.",
+		"REQUIRED_NAME": "Це поле є обов’язковим.",
+		"REQUIRED_LASTNAME": "Це поле є обов’язковим.",
+		"MATCH_PASSWORD": "Паролі не співпадають.",
+		"WRONG_LOCALIZATION": "Локалізація відсутня"
+	}
+}

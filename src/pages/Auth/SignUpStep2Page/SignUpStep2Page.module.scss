@@ -1,0 +1,109 @@
+:global(.title_h2) {
+  margin-top: 24px;
+}
+
+:global(.title_h4) {
+  margin-top: 18px;
+}
+
+.radio_container {
+  margin-top: 26px;
+}
+
+/*******/
+.phone_wrapper{
+
+}
+.street_wrapper {
+  margin-top: 43px;
+}
+
+.apartment_wrapper {
+  margin-top: 43px;
+}
+
+.region_wrapper {
+  margin-top: 43px;
+}
+
+.city_wrapper {
+  margin-top: 43px;
+}
+
+.post_wrapper {
+  margin-top: 43px;
+}
+
+.wrapper_button {
+  margin-top: 44px;
+}
+
+.wrapper_link {
+  margin-top: 25px;
+}
+
+.addresses_container {
+  margin-top: 34px;
+}
+
+.title_address {
+  margin-top: 31px;
+}
+
+.radio_group {
+  margin-top: 13px;
+  overflow: auto;
+}
+
+/********/
+.avatar {
+  margin-top: 24px;
+  height: 100px;
+}
+
+.wrapper_download :global(.button) {
+    margin-top: 14px;
+}
+
+.textarea_sign_up2 {
+  margin-top: 5px;
+  height: 96px;
+  letter-spacing: normal;
+}
+
+.title_about_myself {
+  margin-top: 25px;
+}
+
+.radio_wrapper:nth-child(2) {
+  margin-top: 11px;
+}
+
+.radio_wrapper:nth-child(3) {
+  margin-top: 11px;
+}
+
+/********/
+.checkbox_seller_buyer {
+  margin-top: 5px;
+}
+
+.checkbox {
+  height: 37px;
+  font-size: 12px;
+  --checkbox-padding-start: 0;
+}
+
+.radio {
+  margin-right: 10px;
+  --border-radius: 4px;
+  --inner-border-radius: 4px;
+  --color: var(--violet);
+  --color-checked: var(--violet);
+  width: 24px;
+  height: 24px;
+}
+
+.radio_label {
+  font-size: 12px;
+}
